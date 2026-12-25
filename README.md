@@ -10,6 +10,8 @@ rypt is not open right now. You can leave your email at
 
 ## Entries
 
+- [2026-12-25](entries/2026-12-25.md): an audit log for each encryption key, and
+  request IDs
 - [2026-12-23](entries/2026-12-23.md): a new `rypt` command and Go client, key
   rotation, and signed macOS binaries
 
